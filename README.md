@@ -60,7 +60,7 @@ Para ejecutar este proyecto de forma local, necesitas tener instalado:
 ### 1. Clonar el repositorio
 ```bash
 git clone https://github.com/gonzalezz13/helpDesk.git
-cd api
+cd helpDesk
 ```
 
 ### 2. Configurar la Base de Datos
