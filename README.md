@@ -51,7 +51,7 @@ Para ejecutar este proyecto de forma local, necesitas tener instalado:
 
 1. **Java JDK 21** o superior.
 2. **PostgreSQL** (base de datos ejecutándose localmente o en un contenedor Docker).
-3. Un IDE de desarrollo (IntelliJ IDEA, Eclipse, VS Code).
+3. Un IDE de desarrollo (IntelliJ IDEA, Eclipse, VS Code, Google Antigravity).
 
 ---
 
